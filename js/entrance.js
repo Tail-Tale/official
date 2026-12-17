@@ -9,10 +9,12 @@ function initEntranceSlides() {
   const art = document.querySelector(".entrance-art");
   const slides = [art.querySelector("img")];
 
-  entranceImages.forEach((src) => {
+  const positions = [null, null, "65% 22%", "80% 22%"];
+  entranceImages.forEach((src, i) => {
     const img = document.createElement("img");
     img.src = src;
     img.alt = "";
+    if (positions[i + 1]) img.style.objectPosition = positions[i + 1];
     art.appendChild(img);
     slides.push(img);
   });
