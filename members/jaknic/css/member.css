@@ -304,6 +304,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
   .hero { grid-template-columns: minmax(0, 1fr) 56px; grid-template-rows: 1fr auto; min-height: 0; height: calc(100vh - var(--header-h) - env(safe-area-inset-top, 0px)); height: calc(100svh - var(--header-h) - env(safe-area-inset-top, 0px)); }
   .hero-art { grid-column: 1 / -1; aspect-ratio: unset; max-height: none; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .hero-art img { object-position: 30% 15%; }
   .hero-copy { grid-column: 1; padding: 32px 24px 36px; }
   .hero-name { font-size: 1.15rem; padding: 24px 0; }
 
