@@ -11,7 +11,7 @@ const NEWS_DATA = [
     body: "<p>コミックマーケット109に参加します！</p><h3 style='margin:24px 0 8px;font-size:1rem;'>七咲凪（ななぶさき） ― 東3 ユ47a / Day2（12/30）</h3><div style='display:flex;gap:8px;margin-bottom:16px;'><img src='images/c109_nanabusaki_1.webp' alt='ななぶさき頒布物' style='width:50%;border-radius:8px;'><img src='images/c109_nanabusaki_2.webp' alt='ななぶさき頒布物2' style='width:50%;border-radius:8px;'></div><h3 style='margin:24px 0 8px;font-size:1rem;'>弱肉定食（ドッグフードでBBQ） ― 西2 う41a / Day3（12/31）</h3><img src='images/c109_dogfood.webp' alt='ドッグフードでBBQ頒布物' style='max-width:480px;width:100%;border-radius:8px;margin-bottom:16px;'>",
     info: {
       "イベント": "コミックマーケット109",
-      "日時": "2026年12月（Day2・Day3）",
+      "日時": "2026年12月30日・31日",
       "場所": "東京ビッグサイト",
       "ななぶさき": "東3 ユ47a（Day2 / 12/30）",
       "ドッグフードでBBQ": "西2 う41a（Day3 / 12/31）"
