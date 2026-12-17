@@ -93,7 +93,8 @@ body {
 .entrance-logo { display: block; flex-shrink: 1; width: min(100%, 340px); color: #fff; text-decoration: none; }
 .entrance-logo img { display: block; width: 100%; height: auto; }
 .entrance-logo span {
-  display: inline-block;
+  display: block;
+  text-align: right;
   margin-top: 14px;
   padding-bottom: 3px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.5);
