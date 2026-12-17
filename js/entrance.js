@@ -28,21 +28,35 @@ function initEntranceSlides() {
 initEntranceSlides();
 
 function initLoading() {
-  const screen = document.getElementById("loading");
   const bar = document.getElementById("loading-bar");
-  if (!screen || !bar) return;
-  let prog = 0, finished = false;
-  const done = () => {
-    if (finished) return;
-    finished = true;
-    bar.style.width = "100%";
-    setTimeout(() => screen.classList.add("hidden"), 450);
+  const screen = document.getElementById("loading");
+  if (!bar || !screen) return;
+
+  const imgs = Array.from(document.images);
+  let done = 0;
+  const step = () => {
+    done++;
+    bar.style.width = (done / imgs.length * 100) + "%";
   };
-  const t = setInterval(() => {
-    prog += Math.random() * 16 + 4;
-    if (prog >= 100) { clearInterval(t); done(); } else { bar.style.width = prog + "%"; }
-  }, 70);
-  setTimeout(done, 2500);
+  imgs.forEach(img => {
+    if (img.complete) step();
+    else {
+      img.addEventListener("load", step, { once: true });
+      img.addEventListener("error", step, { once: true });
+    }
+  });
+
+  const loaded = new Promise(resolve => {
+    if (document.readyState === "complete") resolve();
+    else window.addEventListener("load", resolve, { once: true });
+  });
+  const minWait = new Promise(resolve => setTimeout(resolve, 900));
+  const giveUp = new Promise(resolve => setTimeout(resolve, 6000));
+
+  Promise.race([Promise.all([loaded, minWait]), giveUp]).then(() => {
+    bar.style.width = "100%";
+    setTimeout(() => screen.classList.add("hidden"), 400);
+  });
 }
 
 initLoading();
