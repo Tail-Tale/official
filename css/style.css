@@ -486,7 +486,26 @@ nav.scrolled .nav-logo-img {
   letter-spacing: 0.05em;
   text-decoration: none;
 }
-a.about-member-name:hover { opacity: 0.65; }
+.member-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  border: 1.5px solid #c09080;
+  color: #c09080;
+  font-size: 0.8rem;
+  margin-left: 12px;
+  vertical-align: middle;
+  transition: background 0.2s, color 0.2s, transform 0.25s;
+}
+a.about-member-name:hover { opacity: 0.8; }
+a.about-member-name:hover .member-arrow {
+  background: #c09080;
+  color: #fff;
+  transform: translateX(5px);
+}
 
 .about-member-name span {
   font-size: 0.75rem;
