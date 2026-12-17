@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(unzip *)",
+      "WebFetch(domain:109ichiki.com)",
+      "Bash(xargs ls *)",
+      "Bash(sort -k5 -rn)",
+      "Bash(awk '{printf \"%8.0f KB  %s\\\\n\", $5/1024, $9}')",
+      "Bash(magick --version)",
+      "Bash(convert --version)",
+      "Bash(cwebp -version)",
+      "Bash(ffmpeg -version)",
+      "Bash(where ffmpeg *)",
+      "Bash(python3 -c \"from PIL import Image; print\\('Pillow OK'\\)\")",
+      "Bash(python3 *)",
+      "Bash(mkdir -p members/jaknic/images members/jaknic/js members/jaknic/css members/jaknic/shared)",
+      "Bash(cp members/nanasaki/shared/favicon.png members/jaknic/shared/)",
+      "Bash(cp members/nanasaki/shared/perseid_thumb.jpg members/jaknic/shared/)",
+      "Bash(cp members/nanasaki/shared/33.png members/jaknic/shared/)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(python -m http.server 8080)",
+      "Bash(python -m http.server 8081)",
+      "Bash(xargs sed *)"
+    ]
+  }
+}

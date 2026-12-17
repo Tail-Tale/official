@@ -5,7 +5,7 @@ const MEMBER = {
   role: "イラスト・システム",
   circles: [
     { id: "nanabusaki", name: "ななぶさき", label: "個人サークル", role: "主宰" },
-    { id: "tail-tale", name: "ている×ている", label: "参加サークル", role: "イラスト・システム担当", url: "https://tail-tale.github.io/official/", listed: false },
+    { id: "tail-tale", name: "ている×ている", label: "参加サークル", role: "イラスト・システム担当", url: "https://tail-tale.org/", listed: false },
     { id: "guest", name: "寄稿", label: "ゲスト参加", listed: false }
   ],
   avatar: "images/avatar.jpg",

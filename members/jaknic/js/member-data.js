@@ -5,7 +5,7 @@ const MEMBER = {
   role: "イラスト",
   circles: [
     { id: "dogfood-bbq", name: "ドッグフードでBBQ", label: "個人サークル", role: "主宰" },
-    { id: "tail-tale", name: "ている×ている", label: "参加サークル", role: "イラスト担当", url: "https://tail-tale.github.io/official/", listed: false }
+    { id: "tail-tale", name: "ている×ている", label: "参加サークル", role: "イラスト担当", url: "https://tail-tale.org/", listed: false }
   ],
   avatar: "images/avatar.webp",
   kv: "images/IMG_7522.webp",

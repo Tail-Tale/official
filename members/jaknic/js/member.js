@@ -1,5 +1,5 @@
 (function () {
-  const CIRCLE_URL = "https://tail-tale.github.io/official/";
+  const CIRCLE_URL = "https://tail-tale.org/";
   const PAGES = [
     { key: "top",     label: "Top",     href: "index.html" },
     { key: "works",   label: "Works",   href: "works.html" },
