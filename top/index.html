@@ -1,0 +1,195 @@
+<!--
+   /|_/|            /|_/|
+  ( o.o )    x     ( -.- )
+   > ^ <            > ^ <
+  (|   |)          (|   |)
+ (_|   |_)~       (_|   |_)~
+
+  kemomimi always tells me TAIL-TALE!
+
+  最強の攻撃力を誇る　ビッグバトルボール忍
+-->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ている×ている</title>
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&family=Kaisei+Opti:wght@400;700&family=Noto+Serif+JP:wght@300;400;700&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div id="loading">
+  <img class="loading-logo" src="../images/logo.png" alt="ている×ている">
+  <div class="loading-bar-wrap">
+    <div class="loading-bar" id="loading-bar"></div>
+  </div>
+  <div class="loading-text">loading...</div>
+</div>
+
+<nav id="main-nav">
+  <a class="nav-logo" href="#sec-top">
+    <img src="../images/logo.png" alt="ている×ている" class="nav-logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#sec-works">WORKS</a></li>
+    <li><a href="#sec-about">ABOUT</a></li>
+    <li><a href="#sec-news">NEWS</a></li>
+    <li><a href="#sec-contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<section id="sec-top">
+  <div class="top-left">
+    <div class="top-center-block">
+      <div class="top-logo-img"><img src="../images/logo.png" alt="ている×ている"></div>
+<ul class="top-nav-inline">
+        <li><a href="#sec-works">works</a></li>
+        <li><a href="#sec-about">about</a></li>
+        <li><a href="#sec-news">news</a></li>
+        <li><a href="#sec-contact">contact</a></li>
+      </ul>
+      <div class="top-news-list" id="top-news-list"></div>
+      <a href="../news.html" class="top-news-more">NEWS一覧を見る →</a>
+    </div>
+  </div>
+  <div class="top-right" id="top-right-slides"></div>
+</section>
+
+<section id="sec-works">
+  <div class="section-header">
+    <h2><span>作品一覧</span>WORKS</h2>
+  </div>
+  <div class="works-carousel-wrap">
+    <button class="carousel-btn prev" onclick="carouselMove(-1)">&#8592;</button>
+    <div class="works-carousel">
+      <div class="works-track" id="works-track">
+        <a href="https://tail-tale.github.io/perseid/" target="_blank" rel="noopener" class="work-card" style="text-decoration:none;color:inherit;">
+          <img src="../images/perseid_thumb.jpg" alt="Perseid.">
+          <div class="work-card-body">
+            <div class="work-card-title">Perseid.</div>
+            <div class="work-card-meta">ノベルゲーム / 2026年</div>
+          </div>
+        </a>
+        <div class="work-card">
+          <img src="../images/33.png" alt="ているばいている -Tail by Tale-">
+          <div class="work-card-body">
+            <div class="work-card-title">ているばいている -Tail by Tale-</div>
+            <div class="work-card-meta">イラスト集 / 2025年</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-btn next" onclick="carouselMove(1)">&#8594;</button>
+  </div>
+</section>
+
+<section id="sec-about">
+  <div class="about-main">
+    <div class="about-photo">
+      <img src="../images/illust89.png" alt="サークルについて">
+    </div>
+    <div class="about-body">
+      <div class="about-headline">
+        <span class="about-headline-col">ている×ている</span>
+        <span class="about-headline-col accent">私を、<br>見つけて。</span>
+      </div>
+      <div class="about-prose">
+        <p>「ている×ている」は七咲凪・弱肉定食・かみしろの三人で活動する同人サークルです。</p>
+        <p>主にイラスト・ゲームを中心とした作品を制作します。<br>
+        ゆるく気ままに、創作をしたりしなかったりします。</p>
+        <p>各種イベントへの参加も行っています。<br>
+        どうぞよろしくお願いします！</p>
+      </div>
+    </div>
+  </div>
+  <div class="about-second">
+    <div class="about-second-body">
+      <div class="about-divider"></div>
+      <div style="font-family:'Kaisei Opti',serif;font-size:1.55rem;letter-spacing:0.15em;color:#2a1e26;margin-bottom:32px;">MEMBER</div>
+      <div class="about-member">
+        <a class="about-member-name" href="../members/nanasaki/">七咲凪 <span>ななさきなぎ</span><em class="member-arrow">→</em></a>
+        <p>イラスト・システム担当。<br>最近は淡い色使いや、ラフな線で描く。<br>別れや後悔についてろくろをこねる。</p>
+      </div>
+      <div class="about-divider" style="width:24px;margin:24px 0;"></div>
+      <div class="about-member">
+        <a class="about-member-name" href="../members/jaknic/">弱肉定食 <span>じゃくにくていしょく</span><em class="member-arrow">→</em></a>
+        <p>イラスト担当。<br>ポップさと儚さを同居させる透明感のある塗りが得意。<br>ケモミミとショウガ湯をこよなく愛する。</p>
+      </div>
+      <div class="about-divider" style="width:24px;margin:24px 0;"></div>
+      <div class="about-member">
+        <a class="about-member-name" href="../members/kamishiro/">かみしろ<em class="member-arrow">→</em></a>
+        <p>シナリオ担当。<br>泣きゲーとチルい雰囲気ゲーが好き。<br>弱すぎず強すぎない特殊能力が欲しい。</p>
+      </div>
+    </div>
+    <div class="about-second-photo">
+      <img src="../images/5.26.png" alt="メンバー">
+    </div>
+  </div>
+</section>
+
+<section id="sec-news">
+  <div class="section-header">
+    <h2><span>お知らせ</span>NEWS</h2>
+  </div>
+  <div class="news-list">
+    <div id="news-list"></div>
+  </div>
+  <div class="news-more-wrap">
+    <a href="../news.html" class="news-more-btn">NEWS一覧を見る →</a>
+  </div>
+</section>
+
+<section id="sec-contact">
+  <div class="section-header">
+    <h2><span>お問い合わせ・SNS</span>CONTACT</h2>
+  </div>
+  <div class="contact-content">
+    <p class="contact-intro">
+      サークルへのお問い合わせはXのDMよりお気軽にどうぞ。<br>
+      各メンバーのアカウントでも創作物や活動情報を発信しています。
+    </p>
+    <div class="contact-cards">
+      <a href="https://x.com/nanasaki_sub?s=21" target="_blank" rel="noopener" class="contact-card">
+        <div class="contact-card-avatar"><img src="../images/Qw0O9YJe_400x400.jpg" alt="七咲凪"></div>
+        <div class="contact-card-name">七咲凪</div>
+        <div class="contact-card-role">イラスト・システム</div>
+        <div class="contact-card-x"><span>𝕏</span> @nanasaki_sub</div>
+      </a>
+      <a href="https://x.com/jacknic_65?s=21" target="_blank" rel="noopener" class="contact-card">
+        <div class="contact-card-avatar"><img src="../images/EgoS6NSE_400x400.jpg" alt="弱肉定食"></div>
+        <div class="contact-card-name">弱肉定食</div>
+        <div class="contact-card-role">イラスト</div>
+        <div class="contact-card-x"><span>𝕏</span> @jacknic_65</div>
+      </a>
+      <a href="https://x.com/kamisiro_poke?s=21" target="_blank" rel="noopener" class="contact-card">
+        <div class="contact-card-avatar"><img src="../images/93EYMtyA_400x400.jpg" alt="かみしろ"></div>
+        <div class="contact-card-name">かみしろ</div>
+        <div class="contact-card-role">シナリオ</div>
+        <div class="contact-card-x"><span>𝕏</span> @kamisiro_poke</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div id="lightbox" class="lightbox">
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<a href="https://tail-tale.github.io/perseid/" target="_blank" rel="noopener" id="perseidBnr" class="perseid-bnr">
+  <img src="../images/perseid_bnr.png" alt="Perseid. ペルシード 2026.03.14 情報公開">
+  <span class="perseid-bnr-close" id="perseidBnrClose">&times;</span>
+</a>
+
+<footer>
+  &copy; 2026 ている×ている. All rights reserved.
+</footer>
+
+<script src="../js/hello.js"></script>
+<script src="../js/news-data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

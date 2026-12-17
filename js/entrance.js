@@ -1,7 +1,7 @@
 const entranceImages = [
-  "../images/illust89.jpg",
-  "../images/illust_perseid.webp",
-  "../images/illust_jaknic.webp"
+  "images/illust89.jpg",
+  "images/illust_perseid.webp",
+  "images/illust_jaknic.webp"
 ];
 
 function initEntranceSlides() {
