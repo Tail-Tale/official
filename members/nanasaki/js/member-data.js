@@ -83,6 +83,19 @@ const WORKS = [
     link: null
   },
   {
+    id: "stella-ensemble-5",
+    circle: "guest",
+    title: "StellaEnsemble 5+",
+    kana: "きゃべつそふと合同誌",
+    type: "合同誌（寄稿）",
+    year: "2026",
+    role: "寄稿（イラスト）",
+    image: null,
+    text: "きゃべつそふと合同誌。コミックマーケット109にてゲスト参加しました。",
+    credits: "",
+    link: null
+  },
+  {
     id: "perseid",
     circle: "tail-tale",
     title: "Perseid.",
