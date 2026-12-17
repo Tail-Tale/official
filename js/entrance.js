@@ -1,7 +1,7 @@
 const entranceImages = [
+  "images/illust_jaknic.webp",
   "images/illust89.jpg",
-  "images/illust_perseid.webp",
-  "images/illust_jaknic.webp"
+  "images/illust_perseid.webp"
 ];
 
 function initEntranceSlides() {
@@ -9,7 +9,7 @@ function initEntranceSlides() {
   const art = document.querySelector(".entrance-art");
   const slides = [art.querySelector("img")];
 
-  const positions = [null, null, "35% 22%", "25% 22%"];
+  const positions = [null, "25% 22%", null, "35% 22%"];
   entranceImages.forEach((src, i) => {
     const img = document.createElement("img");
     img.src = src;
