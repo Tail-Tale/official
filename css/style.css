@@ -478,12 +478,15 @@ nav.scrolled .nav-logo-img {
 .about-member { margin-bottom: 36px; }
 
 .about-member-name {
+  display: block;
   font-family: "Kaisei Opti", serif;
   font-size: 1.25rem;
   color: #2a1e26;
   margin-bottom: 8px;
   letter-spacing: 0.05em;
+  text-decoration: none;
 }
+a.about-member-name:hover { opacity: 0.65; }
 
 .about-member-name span {
   font-size: 0.75rem;
