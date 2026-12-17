@@ -9,7 +9,7 @@ function initEntranceSlides() {
   const art = document.querySelector(".entrance-art");
   const slides = [art.querySelector("img")];
 
-  const positions = [null, null, "65% 22%", "80% 22%"];
+  const positions = [null, null, "35% 22%", "20% 22%"];
   entranceImages.forEach((src, i) => {
     const img = document.createElement("img");
     img.src = src;
