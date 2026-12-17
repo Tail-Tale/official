@@ -8,10 +8,13 @@ const NEWS_DATA = [
     tagLabel: "イベント",
     title: "コミックマーケット109 参加します",
     summary: "七咲凪（ななぶさき）・弱肉定食（ドッグフードでBBQ）がコミックマーケット109に参加します",
-    body: "<p>コミックマーケット109に参加します！</p><p>七咲凪（ななぶさき）・弱肉定食（ドッグフードでBBQ）がそれぞれ個人サークルとして参加予定です。<br>詳細は決まり次第お知らせします。</p>",
+    body: "<p>コミックマーケット109に参加します！</p><h3 style='margin:24px 0 8px;font-size:1rem;'>七咲凪（ななぶさき） ― ユ47a / Day2</h3><img src='images/c109_nanabusaki_1.webp' alt='ななぶさき頒布物' style='max-width:480px;width:100%;border-radius:8px;margin-bottom:8px;'><img src='images/c109_nanabusaki_2.webp' alt='ななぶさき頒布物2' style='max-width:480px;width:100%;border-radius:8px;margin-bottom:16px;'><h3 style='margin:24px 0 8px;font-size:1rem;'>弱肉定食（ドッグフードでBBQ） ― 西2 う-41a / Day3（12/31）</h3><img src='images/c109_dogfood.webp' alt='ドッグフードでBBQ頒布物' style='max-width:480px;width:100%;border-radius:8px;margin-bottom:16px;'>",
     info: {
       "イベント": "コミックマーケット109",
-      "場所": "東京ビッグサイト"
+      "日時": "2026年12月（Day2・Day3）",
+      "場所": "東京ビッグサイト",
+      "ななぶさき": "ユ47a（Day2）",
+      "ドッグフードでBBQ": "西2 う-41a（Day3 / 12/31）"
     }
   },
   {
