@@ -57,19 +57,6 @@ const HAND_NAME = {
 // 新しい順
 const WORKS = [
   {
-    id: "hanasaku-kimi-e",
-    circle: "nanabusaki",
-    title: "花咲く君へ",
-    kana: "",
-    type: "漫画",
-    year: "2026",
-    role: "",
-    image: "images/hanasaku.webp",
-    text: "ごちうさ漫画ファンブック。コミックマーケット109にて頒布。",
-    credits: "",
-    link: null
-  },
-  {
     id: "apollo",
     circle: "nanabusaki",
     title: "アポロ",
@@ -79,6 +66,19 @@ const WORKS = [
     role: "",
     image: "images/apollo.webp",
     text: "コミックマーケット109にて頒布。",
+    credits: "",
+    link: null
+  },
+  {
+    id: "hanasaku-kimi-e",
+    circle: "nanabusaki",
+    title: "花咲く君へ",
+    kana: "",
+    type: "漫画",
+    year: "2026",
+    role: "",
+    image: "images/hanasaku.webp",
+    text: "ごちうさ漫画ファンブック。コミックマーケット109にて頒布。",
     credits: "",
     link: null
   },
