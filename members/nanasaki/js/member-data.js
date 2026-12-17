@@ -57,6 +57,32 @@ const HAND_NAME = {
 // 新しい順
 const WORKS = [
   {
+    id: "hanasaku-kimi-e",
+    circle: "nanabusaki",
+    title: "花咲く君へ",
+    kana: "",
+    type: "漫画",
+    year: "2026",
+    role: "イラスト",
+    image: "images/hanasaku.webp",
+    text: "ごちうさ漫画ファンブック。コミックマーケット109にて頒布。",
+    credits: "",
+    link: null
+  },
+  {
+    id: "apollo",
+    circle: "nanabusaki",
+    title: "アポロ",
+    kana: "-Apollo-",
+    type: "漫画",
+    year: "2026",
+    role: "イラスト",
+    image: "images/apollo.webp",
+    text: "コミックマーケット109にて頒布。",
+    credits: "",
+    link: null
+  },
+  {
     id: "perseid",
     circle: "tail-tale",
     title: "Perseid.",
@@ -214,6 +240,7 @@ const PROFILE = {
     "ノベルゲーム『Perseid.』では企画とシステムを手がけ、絵とプログラムの両方から作品づくりに関わっています。"
   ],
   history: [
+    { date: "2026.12", text: "コミックマーケット109 に参加、『花咲く君へ』『アポロ』を発行（ななぶさき）" },
     { date: "2026.10", text: "新作ノベルゲーム『Perseid.』を発表（企画・システム）" },
     { date: "2026.04", text: "ごちうさWEBオンリー『てくてくうさぎの通り道』を主催" },
     { date: "2026.02", text: "サークルホームページを公開（システム）" },
